@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.topone-m.com/sitemap.xml
